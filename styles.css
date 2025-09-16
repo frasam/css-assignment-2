@@ -1,0 +1,289 @@
+/* for mobile version */
+@media (max-width: 768px) {
+  
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Funnel Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+h3{
+    font-family: "Tagesschrift", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+}
+
+.body-container{
+    /* margin: auto auto; */
+    /* border: 1px solid red; */
+    margin: 30px 40px;
+    
+}
+.top-container{
+    /* border: 1px solid green; */
+    display: grid;
+    grid-template-rows: 2fr;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 70px;
+    margin-bottom: 20px;
+    background: radial-gradient(circle, #ff9a9e, #fad0c4, #fad390);
+}
+.image-holder{
+    border: 2px solid red;
+    padding: 60px 20px;
+    border-radius: 100%;
+    margin: 20px 60px;
+}
+
+.top-right-container{
+    /* border: 1px solid green; */
+    text-align: center;
+    /* padding: auto; */
+}
+
+.buttom-container{
+    margin-top: 20px;
+    /* border: 1px solid green; */
+    display: grid;
+    grid-template-rows: 2fr 2fr;
+    gap: 10px;
+   
+}
+.buttom-left-container{
+    /* border: 1px solid red; */
+    color: azure;
+    text-align: center;
+    padding: 20px 30px;
+    background: linear-gradient(90deg, #14111a, #43038b);
+    border-radius: 70px;
+}
+.buttom-right-container{
+    /* border: 1px solid green; */
+    color: azure;
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(90deg, #14111a, #43038b);
+    border-radius: 70px;
+}
+
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { 
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pacifico", cursive;
+    font-weight: 200;
+    font-style: normal;
+    
+    
+}
+h3{
+    font-family: "Tagesschrift", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+}
+
+.body-container{
+    margin: 120px;
+    /* border: 1px solid red; */
+    
+}
+.top-container{
+    /* border: 1px solid green; */
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    padding: 20px 40px;
+     border-radius: 70px;
+    margin-bottom: 20px;
+    background: radial-gradient(circle, #ff9a9e, #fad0c4, #fad390);
+}
+.image-holder{
+    border: 2px solid red;
+    padding: 90px 10px ;
+    border-radius: 100%;
+    margin: 20px 60px;
+}
+
+.top-right-container{
+    /* border: 1px solid green; */
+    text-align: center;
+    padding: 40px 60px;
+}
+
+.buttom-container{
+    margin-top: 20px;
+    /* border: 1px solid green; */
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 10px;
+   
+}
+.buttom-left-container{
+    /* border: 1px solid red; */
+    text-align: center;
+    padding: 30px 40px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc, #00f2fe);
+    border-radius: 70px;
+}
+.buttom-right-container{
+    /* border: 1px solid green; */
+    text-align: center;
+    padding: 40px 80px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    border-radius: 70px;
+}
+
+}
+
+/* Large devices (laptops, desktops, 992px–1199px) */
+@media (min-width: 992px) and (max-width: 1199.98px) { 
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pacifico", cursive;
+    font-weight: 200;
+    font-style: normal;
+    
+    
+}
+h3{
+    font-family: "Tagesschrift", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+}
+
+.body-container{
+    margin: 120px;
+    /* border: 1px solid red; */
+    
+}
+.top-container{
+    /* border: 1px solid green; */
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    padding: 20px 40px;
+     border-radius: 70px;
+    margin-bottom: 20px;
+    background: radial-gradient(circle, #ff9a9e, #fad0c4, #fad390);
+}
+.image-holder{
+    border: 2px solid red;
+    padding: 90px 10px ;
+    border-radius: 100%;
+    margin: 20px 60px;
+}
+
+.top-right-container{
+    /* border: 1px solid green; */
+    text-align: center;
+    padding: 40px 60px;
+}
+
+.buttom-container{
+    margin-top: 20px;
+    /* border: 1px solid green; */
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 10px;
+   
+}
+.buttom-left-container{
+    /* border: 1px solid red; */
+    text-align: center;
+    padding: 30px 40px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc, #00f2fe);
+    border-radius: 70px;
+}
+.buttom-right-container{
+    /* border: 1px solid green; */
+    text-align: center;
+    padding: 40px 80px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    border-radius: 70px;
+}
+}
+
+/* Medium devices (tablets, 768px–991px) */
+@media (min-width: 768px) and (max-width: 991.98px) { 
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pacifico", cursive;
+    font-weight: 200;
+    font-style: normal;
+    
+    
+}
+h3{
+    font-family: "Tagesschrift", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+}
+
+.body-container{
+    margin: 120px;
+    /* border: 1px solid red; */
+    
+}
+.top-container{
+    /* border: 1px solid green; */
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    padding: 20px 40px;
+     border-radius: 70px;
+    margin-bottom: 20px;
+    background: radial-gradient(circle, #ff9a9e, #fad0c4, #fad390);
+}
+.image-holder{
+    border: 2px solid red;
+    padding: 90px 10px ;
+    border-radius: 100%;
+    margin: 20px 60px;
+}
+
+.top-right-container{
+    /* border: 1px solid green; */
+    text-align: center;
+    padding: 40px 60px;
+}
+
+.buttom-container{
+    margin-top: 20px;
+    /* border: 1px solid green; */
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 10px;
+   
+}
+.buttom-left-container{
+    /* border: 1px solid red; */
+    text-align: center;
+    padding: 30px 40px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc, #00f2fe);
+    border-radius: 70px;
+}
+.buttom-right-container{
+    /* border: 1px solid green; */
+    text-align: center;
+    padding: 40px 80px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    border-radius: 70px;
+}
+}
